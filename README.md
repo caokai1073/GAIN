@@ -2,8 +2,8 @@
 
 Predicts combinatorial-perturbation response from single-perturbation measurements:
 
-- Single: $\hat{\Delta}(\{A\}) = s(A)$
-- Combo: $\hat{\Delta}(\{A,B\}) = s(A) + s(B) + r(A,B)$
+- Single: $\hat{\Delta}(\{A\}) = \delta(A)$
+- Combo: $\hat{\Delta}(\{A,B\}) = \delta(A) + \delta(B) + r(A,B)$
 
 | Notebook | Dataset | Node features |
 |---|---|---|
