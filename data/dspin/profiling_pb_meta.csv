@@ -1,0 +1,537 @@
+sample,celltype,n_cells
+BI-3812_CD3_MULT-18,B_cell,78
+BI-3812_CD3_MULT-18,CD4T,165
+BI-3812_CD3_MULT-18,CD8T,221
+BI-3812_CD3_MULT-18,Myeloid,81
+BI-3812_CD3_MULT-18,NK,18
+BI-3812_CD3_MULT-18,Other,2
+BMS-813160_CD3_MULT-18,B_cell,82
+BMS-813160_CD3_MULT-18,CD4T,157
+BMS-813160_CD3_MULT-18,CD8T,269
+BMS-813160_CD3_MULT-18,Myeloid,145
+BMS-813160_CD3_MULT-18,NK,26
+BMS-813160_CD3_MULT-18,Other,7
+Belinostat (PXD101)_CD3_MULT-18,B_cell,92
+Belinostat (PXD101)_CD3_MULT-18,CD4T,7
+Belinostat (PXD101)_CD3_MULT-18,CD8T,417
+Belinostat (PXD101)_CD3_MULT-18,Myeloid,186
+Belinostat (PXD101)_CD3_MULT-18,NK,7
+Belinostat (PXD101)_CD3_MULT-18,Other,8
+Bortezomib (PS-341)_Belinostat (PXD101)_CD3_MULT-18,B_cell,2
+Bortezomib (PS-341)_Belinostat (PXD101)_CD3_MULT-18,CD8T,8
+Bortezomib (PS-341)_Belinostat (PXD101)_CD3_MULT-18,NK,1
+Bortezomib (PS-341)_Belinostat (PXD101)_CD3_MULT-18,Other,45
+Bortezomib (PS-341)_Bosutinib (SKI-606)_CD3_MULT-18,CD4T,5
+Bortezomib (PS-341)_Bosutinib (SKI-606)_CD3_MULT-18,CD8T,5
+Bortezomib (PS-341)_Bosutinib (SKI-606)_CD3_MULT-18,Myeloid,4
+Bortezomib (PS-341)_Bosutinib (SKI-606)_CD3_MULT-18,Other,189
+Bortezomib (PS-341)_CD3_MULT-18,B_cell,2
+Bortezomib (PS-341)_CD3_MULT-18,CD4T,2
+Bortezomib (PS-341)_CD3_MULT-18,CD8T,1
+Bortezomib (PS-341)_CD3_MULT-18,Other,128
+Bortezomib (PS-341)_Dasatinib_CD3_MULT-18,B_cell,1
+Bortezomib (PS-341)_Dasatinib_CD3_MULT-18,CD4T,3
+Bortezomib (PS-341)_Dasatinib_CD3_MULT-18,CD8T,7
+Bortezomib (PS-341)_Dasatinib_CD3_MULT-18,Myeloid,1
+Bortezomib (PS-341)_Dasatinib_CD3_MULT-18,Other,243
+Bortezomib (PS-341)_Halcinonide_CD3_MULT-18,CD8T,1
+Bortezomib (PS-341)_Halcinonide_CD3_MULT-18,Myeloid,1
+Bortezomib (PS-341)_Halcinonide_CD3_MULT-18,Other,169
+Bosutinib (SKI-606)_Belinostat (PXD101)_CD3_MULT-18,B_cell,77
+Bosutinib (SKI-606)_Belinostat (PXD101)_CD3_MULT-18,CD4T,2
+Bosutinib (SKI-606)_Belinostat (PXD101)_CD3_MULT-18,CD8T,383
+Bosutinib (SKI-606)_Belinostat (PXD101)_CD3_MULT-18,Myeloid,70
+Bosutinib (SKI-606)_Belinostat (PXD101)_CD3_MULT-18,NK,1
+Bosutinib (SKI-606)_Belinostat (PXD101)_CD3_MULT-18,Other,6
+Bosutinib (SKI-606)_CD3_MULT-18,B_cell,99
+Bosutinib (SKI-606)_CD3_MULT-18,CD4T,209
+Bosutinib (SKI-606)_CD3_MULT-18,CD8T,245
+Bosutinib (SKI-606)_CD3_MULT-18,Myeloid,248
+Bosutinib (SKI-606)_CD3_MULT-18,NK,13
+Bosutinib (SKI-606)_CD3_MULT-18,Other,5
+Bosutinib (SKI-606)_Dasatinib_CD3_MULT-18,B_cell,57
+Bosutinib (SKI-606)_Dasatinib_CD3_MULT-18,CD4T,146
+Bosutinib (SKI-606)_Dasatinib_CD3_MULT-18,CD8T,223
+Bosutinib (SKI-606)_Dasatinib_CD3_MULT-18,Myeloid,134
+Bosutinib (SKI-606)_Dasatinib_CD3_MULT-18,NK,16
+Bosutinib (SKI-606)_Dasatinib_CD3_MULT-18,Other,3
+Bosutinib (SKI-606)_Halcinonide_CD3_MULT-18,B_cell,35
+Bosutinib (SKI-606)_Halcinonide_CD3_MULT-18,CD4T,37
+Bosutinib (SKI-606)_Halcinonide_CD3_MULT-18,CD8T,250
+Bosutinib (SKI-606)_Halcinonide_CD3_MULT-18,Myeloid,106
+Bosutinib (SKI-606)_Halcinonide_CD3_MULT-18,NK,2
+Bosutinib (SKI-606)_Halcinonide_CD3_MULT-18,Other,1
+CONTROL_1_MULT-18,B_cell,108
+CONTROL_1_MULT-18,CD4T,222
+CONTROL_1_MULT-18,CD8T,281
+CONTROL_1_MULT-18,Myeloid,253
+CONTROL_1_MULT-18,NK,22
+CONTROL_1_MULT-18,Other,3
+CONTROL_2_MULT-18,B_cell,43
+CONTROL_2_MULT-18,CD4T,127
+CONTROL_2_MULT-18,CD8T,181
+CONTROL_2_MULT-18,Myeloid,126
+CONTROL_2_MULT-18,NK,13
+CONTROL_2_MULT-18,Other,3
+CONTROL_3_MULT-18,B_cell,67
+CONTROL_3_MULT-18,CD4T,166
+CONTROL_3_MULT-18,CD8T,212
+CONTROL_3_MULT-18,Myeloid,116
+CONTROL_3_MULT-18,NK,21
+CONTROL_3_MULT-18,Other,6
+CONTROL_4_MULT-18,B_cell,51
+CONTROL_4_MULT-18,CD4T,111
+CONTROL_4_MULT-18,CD8T,181
+CONTROL_4_MULT-18,Myeloid,97
+CONTROL_4_MULT-18,NK,12
+CONTROL_4_MULT-18,Other,3
+CONTROL_5_MULT-18,B_cell,67
+CONTROL_5_MULT-18,CD4T,150
+CONTROL_5_MULT-18,CD8T,237
+CONTROL_5_MULT-18,Myeloid,164
+CONTROL_5_MULT-18,NK,13
+CONTROL_5_MULT-18,Other,3
+CONTROL_6_MULT-18,B_cell,63
+CONTROL_6_MULT-18,CD4T,169
+CONTROL_6_MULT-18,CD8T,274
+CONTROL_6_MULT-18,Myeloid,170
+CONTROL_6_MULT-18,NK,28
+CONTROL_6_MULT-18,Other,2
+CONTROL_CD3_1_MULT-18,B_cell,126
+CONTROL_CD3_1_MULT-18,CD4T,164
+CONTROL_CD3_1_MULT-18,CD8T,258
+CONTROL_CD3_1_MULT-18,Myeloid,108
+CONTROL_CD3_1_MULT-18,NK,25
+CONTROL_CD3_1_MULT-18,Other,8
+CONTROL_CD3_2_MULT-18,B_cell,97
+CONTROL_CD3_2_MULT-18,CD4T,178
+CONTROL_CD3_2_MULT-18,CD8T,301
+CONTROL_CD3_2_MULT-18,Myeloid,91
+CONTROL_CD3_2_MULT-18,NK,32
+CONTROL_CD3_2_MULT-18,Other,6
+CONTROL_CD3_3_MULT-18,B_cell,84
+CONTROL_CD3_3_MULT-18,CD4T,134
+CONTROL_CD3_3_MULT-18,CD8T,220
+CONTROL_CD3_3_MULT-18,Myeloid,68
+CONTROL_CD3_3_MULT-18,NK,23
+CONTROL_CD3_3_MULT-18,Other,3
+CONTROL_CD3_4_MULT-18,B_cell,123
+CONTROL_CD3_4_MULT-18,CD4T,214
+CONTROL_CD3_4_MULT-18,CD8T,333
+CONTROL_CD3_4_MULT-18,Myeloid,113
+CONTROL_CD3_4_MULT-18,NK,25
+CONTROL_CD3_4_MULT-18,Other,6
+CONTROL_CD3_5_MULT-18,B_cell,118
+CONTROL_CD3_5_MULT-18,CD4T,228
+CONTROL_CD3_5_MULT-18,CD8T,304
+CONTROL_CD3_5_MULT-18,Myeloid,152
+CONTROL_CD3_5_MULT-18,NK,25
+CONTROL_CD3_5_MULT-18,Other,6
+CONTROL_CD3_6_MULT-18,B_cell,106
+CONTROL_CD3_6_MULT-18,CD4T,216
+CONTROL_CD3_6_MULT-18,CD8T,310
+CONTROL_CD3_6_MULT-18,Myeloid,145
+CONTROL_CD3_6_MULT-18,NK,32
+CONTROL_CD3_6_MULT-18,Other,8
+"Cerdulatinib (PRT062070, PRT2070)_Belinostat (PXD101)_CD3_MULT-18",B_cell,31
+"Cerdulatinib (PRT062070, PRT2070)_Belinostat (PXD101)_CD3_MULT-18",CD4T,2
+"Cerdulatinib (PRT062070, PRT2070)_Belinostat (PXD101)_CD3_MULT-18",CD8T,287
+"Cerdulatinib (PRT062070, PRT2070)_Belinostat (PXD101)_CD3_MULT-18",Myeloid,36
+"Cerdulatinib (PRT062070, PRT2070)_Belinostat (PXD101)_CD3_MULT-18",NK,1
+"Cerdulatinib (PRT062070, PRT2070)_Belinostat (PXD101)_CD3_MULT-18",Other,6
+"Cerdulatinib (PRT062070, PRT2070)_Bortezomib (PS-341)_CD3_MULT-18",B_cell,1
+"Cerdulatinib (PRT062070, PRT2070)_Bortezomib (PS-341)_CD3_MULT-18",CD8T,3
+"Cerdulatinib (PRT062070, PRT2070)_Bortezomib (PS-341)_CD3_MULT-18",NK,1
+"Cerdulatinib (PRT062070, PRT2070)_Bortezomib (PS-341)_CD3_MULT-18",Other,216
+"Cerdulatinib (PRT062070, PRT2070)_Bosutinib (SKI-606)_CD3_MULT-18",B_cell,54
+"Cerdulatinib (PRT062070, PRT2070)_Bosutinib (SKI-606)_CD3_MULT-18",CD4T,215
+"Cerdulatinib (PRT062070, PRT2070)_Bosutinib (SKI-606)_CD3_MULT-18",CD8T,251
+"Cerdulatinib (PRT062070, PRT2070)_Bosutinib (SKI-606)_CD3_MULT-18",Myeloid,185
+"Cerdulatinib (PRT062070, PRT2070)_Bosutinib (SKI-606)_CD3_MULT-18",NK,16
+"Cerdulatinib (PRT062070, PRT2070)_Bosutinib (SKI-606)_CD3_MULT-18",Other,4
+"Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",B_cell,65
+"Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD4T,225
+"Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD8T,277
+"Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Myeloid,226
+"Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",NK,14
+"Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Other,3
+"Cerdulatinib (PRT062070, PRT2070)_Dasatinib_CD3_MULT-18",B_cell,54
+"Cerdulatinib (PRT062070, PRT2070)_Dasatinib_CD3_MULT-18",CD4T,208
+"Cerdulatinib (PRT062070, PRT2070)_Dasatinib_CD3_MULT-18",CD8T,248
+"Cerdulatinib (PRT062070, PRT2070)_Dasatinib_CD3_MULT-18",Myeloid,175
+"Cerdulatinib (PRT062070, PRT2070)_Dasatinib_CD3_MULT-18",NK,13
+"Cerdulatinib (PRT062070, PRT2070)_Dasatinib_CD3_MULT-18",Other,3
+"Cerdulatinib (PRT062070, PRT2070)_Halcinonide_CD3_MULT-18",B_cell,39
+"Cerdulatinib (PRT062070, PRT2070)_Halcinonide_CD3_MULT-18",CD4T,31
+"Cerdulatinib (PRT062070, PRT2070)_Halcinonide_CD3_MULT-18",CD8T,392
+"Cerdulatinib (PRT062070, PRT2070)_Halcinonide_CD3_MULT-18",Myeloid,155
+"Cerdulatinib (PRT062070, PRT2070)_Halcinonide_CD3_MULT-18",NK,2
+"Cerdulatinib (PRT062070, PRT2070)_Halcinonide_CD3_MULT-18",Other,2
+Dasatinib_Belinostat (PXD101)_CD3_MULT-18,B_cell,76
+Dasatinib_Belinostat (PXD101)_CD3_MULT-18,CD8T,430
+Dasatinib_Belinostat (PXD101)_CD3_MULT-18,Myeloid,71
+Dasatinib_Belinostat (PXD101)_CD3_MULT-18,NK,2
+Dasatinib_Belinostat (PXD101)_CD3_MULT-18,Other,11
+Dasatinib_CD3_MULT-18,B_cell,53
+Dasatinib_CD3_MULT-18,CD4T,170
+Dasatinib_CD3_MULT-18,CD8T,288
+Dasatinib_CD3_MULT-18,Myeloid,176
+Dasatinib_CD3_MULT-18,NK,18
+Dasatinib_CD3_MULT-18,Other,6
+Epoxomicin_CD3_MULT-18,Myeloid,1
+Epoxomicin_CD3_MULT-18,Other,46
+Forsythin_Belinostat (PXD101)_CD3_MULT-18,B_cell,120
+Forsythin_Belinostat (PXD101)_CD3_MULT-18,CD4T,4
+Forsythin_Belinostat (PXD101)_CD3_MULT-18,CD8T,525
+Forsythin_Belinostat (PXD101)_CD3_MULT-18,Myeloid,254
+Forsythin_Belinostat (PXD101)_CD3_MULT-18,NK,6
+Forsythin_Belinostat (PXD101)_CD3_MULT-18,Other,9
+Forsythin_Bortezomib (PS-341)_CD3_MULT-18,CD8T,1
+Forsythin_Bortezomib (PS-341)_CD3_MULT-18,Myeloid,1
+Forsythin_Bortezomib (PS-341)_CD3_MULT-18,Other,99
+Forsythin_Bosutinib (SKI-606)_CD3_MULT-18,B_cell,120
+Forsythin_Bosutinib (SKI-606)_CD3_MULT-18,CD4T,240
+Forsythin_Bosutinib (SKI-606)_CD3_MULT-18,CD8T,321
+Forsythin_Bosutinib (SKI-606)_CD3_MULT-18,Myeloid,295
+Forsythin_Bosutinib (SKI-606)_CD3_MULT-18,NK,26
+Forsythin_Bosutinib (SKI-606)_CD3_MULT-18,Other,4
+Forsythin_CD3_MULT-18,B_cell,107
+Forsythin_CD3_MULT-18,CD4T,180
+Forsythin_CD3_MULT-18,CD8T,281
+Forsythin_CD3_MULT-18,Myeloid,116
+Forsythin_CD3_MULT-18,NK,29
+Forsythin_CD3_MULT-18,Other,8
+"Forsythin_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",B_cell,93
+"Forsythin_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD4T,265
+"Forsythin_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD8T,345
+"Forsythin_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Myeloid,306
+"Forsythin_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",NK,25
+"Forsythin_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Other,6
+Forsythin_Dasatinib_CD3_MULT-18,B_cell,53
+Forsythin_Dasatinib_CD3_MULT-18,CD4T,183
+Forsythin_Dasatinib_CD3_MULT-18,CD8T,301
+Forsythin_Dasatinib_CD3_MULT-18,Myeloid,167
+Forsythin_Dasatinib_CD3_MULT-18,NK,17
+Forsythin_Dasatinib_CD3_MULT-18,Other,4
+Forsythin_Halcinonide_CD3_MULT-18,B_cell,68
+Forsythin_Halcinonide_CD3_MULT-18,CD4T,56
+Forsythin_Halcinonide_CD3_MULT-18,CD8T,344
+Forsythin_Halcinonide_CD3_MULT-18,Myeloid,171
+Forsythin_Halcinonide_CD3_MULT-18,NK,9
+Forsythin_Halcinonide_CD3_MULT-18,Other,1
+Forsythin_Tacrolimus (FK506)_CD3_MULT-18,B_cell,97
+Forsythin_Tacrolimus (FK506)_CD3_MULT-18,CD4T,198
+Forsythin_Tacrolimus (FK506)_CD3_MULT-18,CD8T,261
+Forsythin_Tacrolimus (FK506)_CD3_MULT-18,Myeloid,140
+Forsythin_Tacrolimus (FK506)_CD3_MULT-18,NK,17
+Forsythin_Tacrolimus (FK506)_CD3_MULT-18,Other,4
+"Forsythin_Vorinostat (SAHA, MK0683)_CD3_MULT-18",B_cell,115
+"Forsythin_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD4T,14
+"Forsythin_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD8T,518
+"Forsythin_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Myeloid,234
+"Forsythin_Vorinostat (SAHA, MK0683)_CD3_MULT-18",NK,12
+"Forsythin_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Other,10
+GI254023X_CD3_MULT-18,B_cell,47
+GI254023X_CD3_MULT-18,CD4T,62
+GI254023X_CD3_MULT-18,CD8T,113
+GI254023X_CD3_MULT-18,Myeloid,36
+GI254023X_CD3_MULT-18,NK,20
+GI254023X_CD3_MULT-18,Other,1
+Halcinonide_Belinostat (PXD101)_CD3_MULT-18,B_cell,55
+Halcinonide_Belinostat (PXD101)_CD3_MULT-18,CD8T,311
+Halcinonide_Belinostat (PXD101)_CD3_MULT-18,Myeloid,144
+Halcinonide_Belinostat (PXD101)_CD3_MULT-18,Other,6
+Halcinonide_CD3_MULT-18,B_cell,71
+Halcinonide_CD3_MULT-18,CD4T,48
+Halcinonide_CD3_MULT-18,CD8T,333
+Halcinonide_CD3_MULT-18,Myeloid,217
+Halcinonide_CD3_MULT-18,NK,8
+Halcinonide_CD3_MULT-18,Other,8
+Halcinonide_Dasatinib_CD3_MULT-18,B_cell,34
+Halcinonide_Dasatinib_CD3_MULT-18,CD4T,31
+Halcinonide_Dasatinib_CD3_MULT-18,CD8T,352
+Halcinonide_Dasatinib_CD3_MULT-18,Myeloid,194
+Halcinonide_Dasatinib_CD3_MULT-18,NK,12
+Halcinonide_Dasatinib_CD3_MULT-18,Other,5
+MS1943_CD3_MULT-18,B_cell,45
+MS1943_CD3_MULT-18,CD4T,102
+MS1943_CD3_MULT-18,CD8T,158
+MS1943_CD3_MULT-18,Myeloid,57
+MS1943_CD3_MULT-18,NK,15
+MS1943_CD3_MULT-18,Other,2
+Motolimod (VTX-2337)_Belinostat (PXD101)_CD3_MULT-18,B_cell,118
+Motolimod (VTX-2337)_Belinostat (PXD101)_CD3_MULT-18,CD4T,12
+Motolimod (VTX-2337)_Belinostat (PXD101)_CD3_MULT-18,CD8T,438
+Motolimod (VTX-2337)_Belinostat (PXD101)_CD3_MULT-18,Myeloid,303
+Motolimod (VTX-2337)_Belinostat (PXD101)_CD3_MULT-18,NK,11
+Motolimod (VTX-2337)_Belinostat (PXD101)_CD3_MULT-18,Other,4
+Motolimod (VTX-2337)_Bortezomib (PS-341)_CD3_MULT-18,B_cell,2
+Motolimod (VTX-2337)_Bortezomib (PS-341)_CD3_MULT-18,CD8T,2
+Motolimod (VTX-2337)_Bortezomib (PS-341)_CD3_MULT-18,Myeloid,2
+Motolimod (VTX-2337)_Bortezomib (PS-341)_CD3_MULT-18,Other,196
+Motolimod (VTX-2337)_Bosutinib (SKI-606)_CD3_MULT-18,B_cell,57
+Motolimod (VTX-2337)_Bosutinib (SKI-606)_CD3_MULT-18,CD4T,190
+Motolimod (VTX-2337)_Bosutinib (SKI-606)_CD3_MULT-18,CD8T,243
+Motolimod (VTX-2337)_Bosutinib (SKI-606)_CD3_MULT-18,Myeloid,122
+Motolimod (VTX-2337)_Bosutinib (SKI-606)_CD3_MULT-18,NK,23
+Motolimod (VTX-2337)_Bosutinib (SKI-606)_CD3_MULT-18,Other,7
+Motolimod (VTX-2337)_CD3_MULT-18,B_cell,117
+Motolimod (VTX-2337)_CD3_MULT-18,CD4T,154
+Motolimod (VTX-2337)_CD3_MULT-18,CD8T,254
+Motolimod (VTX-2337)_CD3_MULT-18,Myeloid,10
+Motolimod (VTX-2337)_CD3_MULT-18,NK,23
+Motolimod (VTX-2337)_CD3_MULT-18,Other,3
+"Motolimod (VTX-2337)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",B_cell,85
+"Motolimod (VTX-2337)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD4T,234
+"Motolimod (VTX-2337)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD8T,285
+"Motolimod (VTX-2337)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Myeloid,281
+"Motolimod (VTX-2337)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",NK,22
+"Motolimod (VTX-2337)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Other,5
+Motolimod (VTX-2337)_Dasatinib_CD3_MULT-18,B_cell,33
+Motolimod (VTX-2337)_Dasatinib_CD3_MULT-18,CD4T,148
+Motolimod (VTX-2337)_Dasatinib_CD3_MULT-18,CD8T,212
+Motolimod (VTX-2337)_Dasatinib_CD3_MULT-18,Myeloid,127
+Motolimod (VTX-2337)_Dasatinib_CD3_MULT-18,NK,16
+Motolimod (VTX-2337)_Dasatinib_CD3_MULT-18,Other,4
+Motolimod (VTX-2337)_Forsythin_CD3_MULT-18,B_cell,127
+Motolimod (VTX-2337)_Forsythin_CD3_MULT-18,CD4T,193
+Motolimod (VTX-2337)_Forsythin_CD3_MULT-18,CD8T,270
+Motolimod (VTX-2337)_Forsythin_CD3_MULT-18,Myeloid,106
+Motolimod (VTX-2337)_Forsythin_CD3_MULT-18,NK,26
+Motolimod (VTX-2337)_Forsythin_CD3_MULT-18,Other,10
+Motolimod (VTX-2337)_Halcinonide_CD3_MULT-18,B_cell,103
+Motolimod (VTX-2337)_Halcinonide_CD3_MULT-18,CD4T,144
+Motolimod (VTX-2337)_Halcinonide_CD3_MULT-18,CD8T,375
+Motolimod (VTX-2337)_Halcinonide_CD3_MULT-18,Myeloid,193
+Motolimod (VTX-2337)_Halcinonide_CD3_MULT-18,NK,24
+Motolimod (VTX-2337)_Halcinonide_CD3_MULT-18,Other,5
+Motolimod (VTX-2337)_Tacrolimus (FK506)_CD3_MULT-18,B_cell,96
+Motolimod (VTX-2337)_Tacrolimus (FK506)_CD3_MULT-18,CD4T,160
+Motolimod (VTX-2337)_Tacrolimus (FK506)_CD3_MULT-18,CD8T,228
+Motolimod (VTX-2337)_Tacrolimus (FK506)_CD3_MULT-18,Myeloid,67
+Motolimod (VTX-2337)_Tacrolimus (FK506)_CD3_MULT-18,NK,21
+"Motolimod (VTX-2337)_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",B_cell,121
+"Motolimod (VTX-2337)_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",CD4T,209
+"Motolimod (VTX-2337)_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",CD8T,291
+"Motolimod (VTX-2337)_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",Myeloid,155
+"Motolimod (VTX-2337)_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",NK,24
+"Motolimod (VTX-2337)_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",Other,6
+"Motolimod (VTX-2337)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",B_cell,118
+"Motolimod (VTX-2337)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD4T,34
+"Motolimod (VTX-2337)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD8T,419
+"Motolimod (VTX-2337)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Myeloid,243
+"Motolimod (VTX-2337)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",NK,5
+"Motolimod (VTX-2337)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Other,7
+Naproxen Sodium_Belinostat (PXD101)_CD3_MULT-18,B_cell,135
+Naproxen Sodium_Belinostat (PXD101)_CD3_MULT-18,CD4T,6
+Naproxen Sodium_Belinostat (PXD101)_CD3_MULT-18,CD8T,455
+Naproxen Sodium_Belinostat (PXD101)_CD3_MULT-18,Myeloid,246
+Naproxen Sodium_Belinostat (PXD101)_CD3_MULT-18,NK,11
+Naproxen Sodium_Belinostat (PXD101)_CD3_MULT-18,Other,2
+Naproxen Sodium_Bortezomib (PS-341)_CD3_MULT-18,CD4T,1
+Naproxen Sodium_Bortezomib (PS-341)_CD3_MULT-18,CD8T,2
+Naproxen Sodium_Bortezomib (PS-341)_CD3_MULT-18,NK,1
+Naproxen Sodium_Bortezomib (PS-341)_CD3_MULT-18,Other,162
+Naproxen Sodium_Bosutinib (SKI-606)_CD3_MULT-18,B_cell,112
+Naproxen Sodium_Bosutinib (SKI-606)_CD3_MULT-18,CD4T,259
+Naproxen Sodium_Bosutinib (SKI-606)_CD3_MULT-18,CD8T,311
+Naproxen Sodium_Bosutinib (SKI-606)_CD3_MULT-18,Myeloid,328
+Naproxen Sodium_Bosutinib (SKI-606)_CD3_MULT-18,NK,18
+Naproxen Sodium_Bosutinib (SKI-606)_CD3_MULT-18,Other,5
+Naproxen Sodium_CD3_MULT-18,B_cell,128
+Naproxen Sodium_CD3_MULT-18,CD4T,195
+Naproxen Sodium_CD3_MULT-18,CD8T,308
+Naproxen Sodium_CD3_MULT-18,Myeloid,167
+Naproxen Sodium_CD3_MULT-18,NK,27
+Naproxen Sodium_CD3_MULT-18,Other,8
+"Naproxen Sodium_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",B_cell,97
+"Naproxen Sodium_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD4T,259
+"Naproxen Sodium_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD8T,293
+"Naproxen Sodium_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Myeloid,288
+"Naproxen Sodium_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",NK,14
+"Naproxen Sodium_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Other,3
+Naproxen Sodium_Dasatinib_CD3_MULT-18,B_cell,44
+Naproxen Sodium_Dasatinib_CD3_MULT-18,CD4T,201
+Naproxen Sodium_Dasatinib_CD3_MULT-18,CD8T,269
+Naproxen Sodium_Dasatinib_CD3_MULT-18,Myeloid,204
+Naproxen Sodium_Dasatinib_CD3_MULT-18,NK,26
+Naproxen Sodium_Dasatinib_CD3_MULT-18,Other,3
+Naproxen Sodium_Forsythin_CD3_MULT-18,B_cell,107
+Naproxen Sodium_Forsythin_CD3_MULT-18,CD4T,214
+Naproxen Sodium_Forsythin_CD3_MULT-18,CD8T,286
+Naproxen Sodium_Forsythin_CD3_MULT-18,Myeloid,145
+Naproxen Sodium_Forsythin_CD3_MULT-18,NK,24
+Naproxen Sodium_Forsythin_CD3_MULT-18,Other,12
+Naproxen Sodium_Halcinonide_CD3_MULT-18,B_cell,102
+Naproxen Sodium_Halcinonide_CD3_MULT-18,CD4T,86
+Naproxen Sodium_Halcinonide_CD3_MULT-18,CD8T,432
+Naproxen Sodium_Halcinonide_CD3_MULT-18,Myeloid,267
+Naproxen Sodium_Halcinonide_CD3_MULT-18,NK,17
+Naproxen Sodium_Halcinonide_CD3_MULT-18,Other,6
+Naproxen Sodium_Motolimod (VTX-2337)_CD3_MULT-18,B_cell,101
+Naproxen Sodium_Motolimod (VTX-2337)_CD3_MULT-18,CD4T,133
+Naproxen Sodium_Motolimod (VTX-2337)_CD3_MULT-18,CD8T,225
+Naproxen Sodium_Motolimod (VTX-2337)_CD3_MULT-18,Myeloid,87
+Naproxen Sodium_Motolimod (VTX-2337)_CD3_MULT-18,NK,22
+Naproxen Sodium_Motolimod (VTX-2337)_CD3_MULT-18,Other,7
+Naproxen Sodium_Tacrolimus (FK506)_CD3_MULT-18,B_cell,74
+Naproxen Sodium_Tacrolimus (FK506)_CD3_MULT-18,CD4T,134
+Naproxen Sodium_Tacrolimus (FK506)_CD3_MULT-18,CD8T,218
+Naproxen Sodium_Tacrolimus (FK506)_CD3_MULT-18,Myeloid,113
+Naproxen Sodium_Tacrolimus (FK506)_CD3_MULT-18,NK,20
+Naproxen Sodium_Tacrolimus (FK506)_CD3_MULT-18,Other,7
+"Naproxen Sodium_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",B_cell,126
+"Naproxen Sodium_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",CD4T,212
+"Naproxen Sodium_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",CD8T,324
+"Naproxen Sodium_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",Myeloid,186
+"Naproxen Sodium_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",NK,21
+"Naproxen Sodium_Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",Other,4
+"Naproxen Sodium_Vorinostat (SAHA, MK0683)_CD3_MULT-18",B_cell,140
+"Naproxen Sodium_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD4T,12
+"Naproxen Sodium_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD8T,497
+"Naproxen Sodium_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Myeloid,282
+"Naproxen Sodium_Vorinostat (SAHA, MK0683)_CD3_MULT-18",NK,13
+"Naproxen Sodium_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Other,6
+S49076_CD3_MULT-18,B_cell,55
+S49076_CD3_MULT-18,CD4T,92
+S49076_CD3_MULT-18,CD8T,179
+S49076_CD3_MULT-18,Myeloid,48
+S49076_CD3_MULT-18,NK,26
+S49076_CD3_MULT-18,Other,5
+Tacrolimus (FK506)_Belinostat (PXD101)_CD3_MULT-18,B_cell,115
+Tacrolimus (FK506)_Belinostat (PXD101)_CD3_MULT-18,CD8T,453
+Tacrolimus (FK506)_Belinostat (PXD101)_CD3_MULT-18,Myeloid,199
+Tacrolimus (FK506)_Belinostat (PXD101)_CD3_MULT-18,NK,6
+Tacrolimus (FK506)_Belinostat (PXD101)_CD3_MULT-18,Other,6
+Tacrolimus (FK506)_Bortezomib (PS-341)_CD3_MULT-18,B_cell,1
+Tacrolimus (FK506)_Bortezomib (PS-341)_CD3_MULT-18,CD4T,1
+Tacrolimus (FK506)_Bortezomib (PS-341)_CD3_MULT-18,CD8T,1
+Tacrolimus (FK506)_Bortezomib (PS-341)_CD3_MULT-18,Myeloid,1
+Tacrolimus (FK506)_Bortezomib (PS-341)_CD3_MULT-18,NK,1
+Tacrolimus (FK506)_Bortezomib (PS-341)_CD3_MULT-18,Other,173
+Tacrolimus (FK506)_Bosutinib (SKI-606)_CD3_MULT-18,B_cell,48
+Tacrolimus (FK506)_Bosutinib (SKI-606)_CD3_MULT-18,CD4T,193
+Tacrolimus (FK506)_Bosutinib (SKI-606)_CD3_MULT-18,CD8T,220
+Tacrolimus (FK506)_Bosutinib (SKI-606)_CD3_MULT-18,Myeloid,225
+Tacrolimus (FK506)_Bosutinib (SKI-606)_CD3_MULT-18,NK,15
+Tacrolimus (FK506)_Bosutinib (SKI-606)_CD3_MULT-18,Other,3
+Tacrolimus (FK506)_CD3_MULT-18,B_cell,72
+Tacrolimus (FK506)_CD3_MULT-18,CD4T,144
+Tacrolimus (FK506)_CD3_MULT-18,CD8T,223
+Tacrolimus (FK506)_CD3_MULT-18,Myeloid,160
+Tacrolimus (FK506)_CD3_MULT-18,NK,23
+Tacrolimus (FK506)_CD3_MULT-18,Other,5
+"Tacrolimus (FK506)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",B_cell,80
+"Tacrolimus (FK506)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD4T,262
+"Tacrolimus (FK506)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD8T,269
+"Tacrolimus (FK506)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Myeloid,250
+"Tacrolimus (FK506)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",NK,19
+"Tacrolimus (FK506)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Other,6
+Tacrolimus (FK506)_Dasatinib_CD3_MULT-18,B_cell,32
+Tacrolimus (FK506)_Dasatinib_CD3_MULT-18,CD4T,156
+Tacrolimus (FK506)_Dasatinib_CD3_MULT-18,CD8T,241
+Tacrolimus (FK506)_Dasatinib_CD3_MULT-18,Myeloid,130
+Tacrolimus (FK506)_Dasatinib_CD3_MULT-18,NK,25
+Tacrolimus (FK506)_Dasatinib_CD3_MULT-18,Other,2
+Tacrolimus (FK506)_Halcinonide_CD3_MULT-18,B_cell,56
+Tacrolimus (FK506)_Halcinonide_CD3_MULT-18,CD4T,62
+Tacrolimus (FK506)_Halcinonide_CD3_MULT-18,CD8T,393
+Tacrolimus (FK506)_Halcinonide_CD3_MULT-18,Myeloid,256
+Tacrolimus (FK506)_Halcinonide_CD3_MULT-18,NK,4
+Tacrolimus (FK506)_Halcinonide_CD3_MULT-18,Other,3
+"Tacrolimus (FK506)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",B_cell,52
+"Tacrolimus (FK506)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD4T,4
+"Tacrolimus (FK506)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD8T,354
+"Tacrolimus (FK506)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Myeloid,101
+"Tacrolimus (FK506)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",NK,6
+"Tacrolimus (FK506)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Other,7
+"Temsirolimus (CCI-779, NSC 683864)_Belinostat (PXD101)_CD3_MULT-18",B_cell,94
+"Temsirolimus (CCI-779, NSC 683864)_Belinostat (PXD101)_CD3_MULT-18",CD4T,1
+"Temsirolimus (CCI-779, NSC 683864)_Belinostat (PXD101)_CD3_MULT-18",CD8T,477
+"Temsirolimus (CCI-779, NSC 683864)_Belinostat (PXD101)_CD3_MULT-18",Myeloid,200
+"Temsirolimus (CCI-779, NSC 683864)_Belinostat (PXD101)_CD3_MULT-18",NK,9
+"Temsirolimus (CCI-779, NSC 683864)_Belinostat (PXD101)_CD3_MULT-18",Other,5
+"Temsirolimus (CCI-779, NSC 683864)_Bortezomib (PS-341)_CD3_MULT-18",CD4T,2
+"Temsirolimus (CCI-779, NSC 683864)_Bortezomib (PS-341)_CD3_MULT-18",CD8T,3
+"Temsirolimus (CCI-779, NSC 683864)_Bortezomib (PS-341)_CD3_MULT-18",Myeloid,1
+"Temsirolimus (CCI-779, NSC 683864)_Bortezomib (PS-341)_CD3_MULT-18",Other,142
+"Temsirolimus (CCI-779, NSC 683864)_Bosutinib (SKI-606)_CD3_MULT-18",B_cell,59
+"Temsirolimus (CCI-779, NSC 683864)_Bosutinib (SKI-606)_CD3_MULT-18",CD4T,223
+"Temsirolimus (CCI-779, NSC 683864)_Bosutinib (SKI-606)_CD3_MULT-18",CD8T,266
+"Temsirolimus (CCI-779, NSC 683864)_Bosutinib (SKI-606)_CD3_MULT-18",Myeloid,236
+"Temsirolimus (CCI-779, NSC 683864)_Bosutinib (SKI-606)_CD3_MULT-18",NK,16
+"Temsirolimus (CCI-779, NSC 683864)_Bosutinib (SKI-606)_CD3_MULT-18",Other,5
+"Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",B_cell,84
+"Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",CD4T,165
+"Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",CD8T,253
+"Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",Myeloid,132
+"Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",NK,22
+"Temsirolimus (CCI-779, NSC 683864)_CD3_MULT-18",Other,3
+"Temsirolimus (CCI-779, NSC 683864)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",B_cell,53
+"Temsirolimus (CCI-779, NSC 683864)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD4T,171
+"Temsirolimus (CCI-779, NSC 683864)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",CD8T,264
+"Temsirolimus (CCI-779, NSC 683864)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Myeloid,172
+"Temsirolimus (CCI-779, NSC 683864)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",NK,14
+"Temsirolimus (CCI-779, NSC 683864)_Cerdulatinib (PRT062070, PRT2070)_CD3_MULT-18",Other,6
+"Temsirolimus (CCI-779, NSC 683864)_Dasatinib_CD3_MULT-18",B_cell,47
+"Temsirolimus (CCI-779, NSC 683864)_Dasatinib_CD3_MULT-18",CD4T,141
+"Temsirolimus (CCI-779, NSC 683864)_Dasatinib_CD3_MULT-18",CD8T,221
+"Temsirolimus (CCI-779, NSC 683864)_Dasatinib_CD3_MULT-18",Myeloid,112
+"Temsirolimus (CCI-779, NSC 683864)_Dasatinib_CD3_MULT-18",NK,21
+"Temsirolimus (CCI-779, NSC 683864)_Dasatinib_CD3_MULT-18",Other,2
+"Temsirolimus (CCI-779, NSC 683864)_Forsythin_CD3_MULT-18",B_cell,96
+"Temsirolimus (CCI-779, NSC 683864)_Forsythin_CD3_MULT-18",CD4T,149
+"Temsirolimus (CCI-779, NSC 683864)_Forsythin_CD3_MULT-18",CD8T,250
+"Temsirolimus (CCI-779, NSC 683864)_Forsythin_CD3_MULT-18",Myeloid,96
+"Temsirolimus (CCI-779, NSC 683864)_Forsythin_CD3_MULT-18",NK,17
+"Temsirolimus (CCI-779, NSC 683864)_Forsythin_CD3_MULT-18",Other,3
+"Temsirolimus (CCI-779, NSC 683864)_Halcinonide_CD3_MULT-18",B_cell,86
+"Temsirolimus (CCI-779, NSC 683864)_Halcinonide_CD3_MULT-18",CD4T,47
+"Temsirolimus (CCI-779, NSC 683864)_Halcinonide_CD3_MULT-18",CD8T,470
+"Temsirolimus (CCI-779, NSC 683864)_Halcinonide_CD3_MULT-18",Myeloid,277
+"Temsirolimus (CCI-779, NSC 683864)_Halcinonide_CD3_MULT-18",NK,14
+"Temsirolimus (CCI-779, NSC 683864)_Halcinonide_CD3_MULT-18",Other,8
+"Temsirolimus (CCI-779, NSC 683864)_Tacrolimus (FK506)_CD3_MULT-18",B_cell,85
+"Temsirolimus (CCI-779, NSC 683864)_Tacrolimus (FK506)_CD3_MULT-18",CD4T,200
+"Temsirolimus (CCI-779, NSC 683864)_Tacrolimus (FK506)_CD3_MULT-18",CD8T,279
+"Temsirolimus (CCI-779, NSC 683864)_Tacrolimus (FK506)_CD3_MULT-18",Myeloid,209
+"Temsirolimus (CCI-779, NSC 683864)_Tacrolimus (FK506)_CD3_MULT-18",NK,24
+"Temsirolimus (CCI-779, NSC 683864)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",B_cell,115
+"Temsirolimus (CCI-779, NSC 683864)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD4T,9
+"Temsirolimus (CCI-779, NSC 683864)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD8T,537
+"Temsirolimus (CCI-779, NSC 683864)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Myeloid,184
+"Temsirolimus (CCI-779, NSC 683864)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",NK,11
+"Temsirolimus (CCI-779, NSC 683864)_Vorinostat (SAHA, MK0683)_CD3_MULT-18",Other,2
+"Vorinostat (SAHA, MK0683)_Belinostat (PXD101)_CD3_MULT-18",B_cell,102
+"Vorinostat (SAHA, MK0683)_Belinostat (PXD101)_CD3_MULT-18",CD4T,1
+"Vorinostat (SAHA, MK0683)_Belinostat (PXD101)_CD3_MULT-18",CD8T,409
+"Vorinostat (SAHA, MK0683)_Belinostat (PXD101)_CD3_MULT-18",Myeloid,139
+"Vorinostat (SAHA, MK0683)_Belinostat (PXD101)_CD3_MULT-18",NK,2
+"Vorinostat (SAHA, MK0683)_Belinostat (PXD101)_CD3_MULT-18",Other,24
+"Vorinostat (SAHA, MK0683)_Bortezomib (PS-341)_CD3_MULT-18",B_cell,1
+"Vorinostat (SAHA, MK0683)_Bortezomib (PS-341)_CD3_MULT-18",CD8T,5
+"Vorinostat (SAHA, MK0683)_Bortezomib (PS-341)_CD3_MULT-18",Other,75
+"Vorinostat (SAHA, MK0683)_Bosutinib (SKI-606)_CD3_MULT-18",B_cell,33
+"Vorinostat (SAHA, MK0683)_Bosutinib (SKI-606)_CD3_MULT-18",CD4T,2
+"Vorinostat (SAHA, MK0683)_Bosutinib (SKI-606)_CD3_MULT-18",CD8T,284
+"Vorinostat (SAHA, MK0683)_Bosutinib (SKI-606)_CD3_MULT-18",Myeloid,44
+"Vorinostat (SAHA, MK0683)_Bosutinib (SKI-606)_CD3_MULT-18",NK,6
+"Vorinostat (SAHA, MK0683)_Bosutinib (SKI-606)_CD3_MULT-18",Other,5
+"Vorinostat (SAHA, MK0683)_CD3_MULT-18",B_cell,47
+"Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD4T,6
+"Vorinostat (SAHA, MK0683)_CD3_MULT-18",CD8T,254
+"Vorinostat (SAHA, MK0683)_CD3_MULT-18",Myeloid,82
+"Vorinostat (SAHA, MK0683)_CD3_MULT-18",NK,6
+"Vorinostat (SAHA, MK0683)_CD3_MULT-18",Other,5
+"Vorinostat (SAHA, MK0683)_Dasatinib_CD3_MULT-18",B_cell,54
+"Vorinostat (SAHA, MK0683)_Dasatinib_CD3_MULT-18",CD4T,4
+"Vorinostat (SAHA, MK0683)_Dasatinib_CD3_MULT-18",CD8T,382
+"Vorinostat (SAHA, MK0683)_Dasatinib_CD3_MULT-18",Myeloid,50
+"Vorinostat (SAHA, MK0683)_Dasatinib_CD3_MULT-18",NK,9
+"Vorinostat (SAHA, MK0683)_Dasatinib_CD3_MULT-18",Other,11
+"Vorinostat (SAHA, MK0683)_Halcinonide_CD3_MULT-18",B_cell,74
+"Vorinostat (SAHA, MK0683)_Halcinonide_CD3_MULT-18",CD4T,7
+"Vorinostat (SAHA, MK0683)_Halcinonide_CD3_MULT-18",CD8T,417
+"Vorinostat (SAHA, MK0683)_Halcinonide_CD3_MULT-18",Myeloid,182
+"Vorinostat (SAHA, MK0683)_Halcinonide_CD3_MULT-18",NK,7
+"Vorinostat (SAHA, MK0683)_Halcinonide_CD3_MULT-18",Other,13

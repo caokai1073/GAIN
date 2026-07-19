@@ -1,0 +1,1170 @@
+{
+  "split": "seen0",
+  "n_folds": 25,
+  "folds": [
+    {
+      "fold": 0,
+      "held_out_drugs": [
+        "Cediranib",
+        "PCI-34501"
+      ],
+      "train_pids": [
+        "Givinostat+SRT1720",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib"
+      ],
+      "test_pids": [
+        "Cediranib+PCI-34501"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 1,
+      "held_out_drugs": [
+        "Givinostat",
+        "SRT1720"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT2104",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+SRT1720"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 2,
+      "held_out_drugs": [
+        "panobinostat",
+        "SRT3025"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib"
+      ],
+      "test_pids": [
+        "panobinostat+SRT3025"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 3,
+      "held_out_drugs": [
+        "panobinostat",
+        "PCI-34051"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+PCI-34051"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 4,
+      "held_out_drugs": [
+        "Dacinostat",
+        "PCI-34051"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "panobinostat+SRT3025",
+        "panobinostat+Sorafenib",
+        "Givinostat+Cediranib",
+        "panobinostat+dasatinib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Dacinostat+PCI-34051"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 5,
+      "held_out_drugs": [
+        "panobinostat",
+        "Sorafenib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+Sorafenib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 6,
+      "held_out_drugs": [
+        "Givinostat",
+        "Cediranib"
+      ],
+      "train_pids": [
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib"
+      ],
+      "test_pids": [
+        "Givinostat+Cediranib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 7,
+      "held_out_drugs": [
+        "Dacinostat",
+        "Danusertib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Givinostat+Cediranib",
+        "panobinostat+dasatinib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Dacinostat+Danusertib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 8,
+      "held_out_drugs": [
+        "panobinostat",
+        "dasatinib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "SRT2104+Alvespimycin",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+dasatinib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib"
+      ]
+    },
+    {
+      "fold": 9,
+      "held_out_drugs": [
+        "Givinostat",
+        "Tanespimycin"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+Tanespimycin"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 10,
+      "held_out_drugs": [
+        "Givinostat",
+        "Carmofur"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+Carmofur"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 11,
+      "held_out_drugs": [
+        "panobinostat",
+        "SRT2104"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+Sorafenib",
+        "Givinostat+dasatinib",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+SRT2104"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 12,
+      "held_out_drugs": [
+        "panobinostat",
+        "SRT1720"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+SRT1720"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 13,
+      "held_out_drugs": [
+        "panobinostat",
+        "crizotinib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+crizotinib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 14,
+      "held_out_drugs": [
+        "Alvespimycin",
+        "Pirarubicin"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "panobinostat+Curcumin",
+        "Givinostat+dasatinib",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Alvespimycin+Pirarubicin"
+      ],
+      "train_drugs": [
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 15,
+      "held_out_drugs": [
+        "Givinostat",
+        "SRT2104"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "Dacinostat+dasatinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+SRT2104"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 16,
+      "held_out_drugs": [
+        "Givinostat",
+        "Sorafenib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+Sorafenib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 17,
+      "held_out_drugs": [
+        "panobinostat",
+        "Alvespimycin"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "Givinostat+dasatinib",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+Alvespimycin"
+      ],
+      "train_drugs": [
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 18,
+      "held_out_drugs": [
+        "panobinostat",
+        "Curcumin"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "Dacinostat+PCI-34051",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "panobinostat+Curcumin"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib"
+      ]
+    },
+    {
+      "fold": 19,
+      "held_out_drugs": [
+        "Givinostat",
+        "dasatinib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+dasatinib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 20,
+      "held_out_drugs": [
+        "SRT2104",
+        "Alvespimycin"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Givinostat+Cediranib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Givinostat+Sorafenib",
+        "panobinostat+Curcumin",
+        "Givinostat+dasatinib",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "SRT2104+Alvespimycin"
+      ],
+      "train_drugs": [
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 21,
+      "held_out_drugs": [
+        "Dacinostat",
+        "dasatinib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "Givinostat+SRT1720",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Givinostat+Cediranib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Dacinostat+dasatinib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 22,
+      "held_out_drugs": [
+        "Givinostat",
+        "Curcumin"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+Curcumin"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 23,
+      "held_out_drugs": [
+        "Givinostat",
+        "crizotinib"
+      ],
+      "train_pids": [
+        "Cediranib+PCI-34501",
+        "panobinostat+SRT3025",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "Alvespimycin+Pirarubicin",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "SRT3025+Cediranib"
+      ],
+      "test_pids": [
+        "Givinostat+crizotinib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Cediranib",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "SRT3025",
+        "Sorafenib",
+        "Tanespimycin",
+        "dasatinib",
+        "panobinostat"
+      ]
+    },
+    {
+      "fold": 24,
+      "held_out_drugs": [
+        "SRT3025",
+        "Cediranib"
+      ],
+      "train_pids": [
+        "Givinostat+SRT1720",
+        "panobinostat+PCI-34051",
+        "Dacinostat+PCI-34051",
+        "panobinostat+Sorafenib",
+        "Dacinostat+Danusertib",
+        "panobinostat+dasatinib",
+        "Givinostat+Tanespimycin",
+        "Givinostat+Carmofur",
+        "panobinostat+SRT2104",
+        "panobinostat+SRT1720",
+        "panobinostat+crizotinib",
+        "Alvespimycin+Pirarubicin",
+        "Givinostat+SRT2104",
+        "Givinostat+Sorafenib",
+        "panobinostat+Alvespimycin",
+        "panobinostat+Curcumin",
+        "Givinostat+dasatinib",
+        "SRT2104+Alvespimycin",
+        "Dacinostat+dasatinib",
+        "Givinostat+Curcumin",
+        "Givinostat+crizotinib"
+      ],
+      "test_pids": [
+        "SRT3025+Cediranib"
+      ],
+      "train_drugs": [
+        "Alvespimycin",
+        "Carmofur",
+        "Curcumin",
+        "Dacinostat",
+        "Danusertib",
+        "Givinostat",
+        "PCI-34051",
+        "PCI-34501",
+        "Pirarubicin",
+        "SRT1720",
+        "SRT2104",
+        "Sorafenib",
+        "Tanespimycin",
+        "crizotinib",
+        "dasatinib",
+        "panobinostat"
+      ]
+    }
+  ]
+}
