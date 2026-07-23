@@ -1,9 +1,19 @@
 # GAIN — Graph-Augmented Interaction Network
 
+![GAIN overview](figure.png)
+
 Predicts combinatorial-perturbation response from single-perturbation measurements:
 
 - Single: $\hat{\Delta}(\{A\}) = \delta(A)$
 - Combo: $\hat{\Delta}(\{A,B\}) = \delta(A) + \delta(B) + r(A,B)$
+
+## Try it online
+
+**[www.combo-gain.com](https://www.combo-gain.com)** — upload your own bulk/pseudobulk
+perturbation data (control + single-perturbation profiles, optionally some known combinations),
+pick two genes or drugs, and get GAIN's predicted combined-effect profile — no installation
+required. Training and inference run locally on our server; nothing is required from you beyond
+a CSV upload.
 
 | Notebook | Dataset | Node features |
 |---|---|---|
