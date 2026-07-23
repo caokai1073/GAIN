@@ -1,4 +1,4 @@
-"""GAIN: Graph-Augmented Interaction Network for perturbation prediction.
+"""GAIN: Generalizable Additive Interaction Network for perturbation prediction.
 
 Prediction structure:
     Δ̂({g})   = s(g)
@@ -83,7 +83,7 @@ class VAEBottleneck(nn.Module):
 
 
 class GAIN(nn.Module):
-    """Graph-Augmented Interaction Network.
+    """Generalizable Additive Interaction Network.
 
     Optional VAE bottleneck on the single_head pathway (use_vae=True):
         H[g] → single_hidden → VAEBottleneck → single_out → Δ

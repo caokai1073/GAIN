@@ -1,4 +1,4 @@
-# GAIN — Graph-Augmented Interaction Network
+# GAIN — Generalizable Additive Interaction Network
 
 ![GAIN overview](figure.png)
 
