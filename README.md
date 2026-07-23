@@ -15,6 +15,8 @@ pick two genes or drugs, and get GAIN's predicted combined-effect profile — no
 required. Training and inference run locally on our server; nothing is required from you beyond
 a CSV upload.
 
+## Notebooks
+
 | Notebook | Dataset | Node features |
 |---|---|---|
 | `gain_training_gene.ipynb` | Norman 2019 (CRISPRa, K562) | PCA (control-cell co-expression); optional GenePT/Geneformer |
