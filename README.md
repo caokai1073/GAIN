@@ -22,6 +22,7 @@ a CSV upload.
 | `gain_training_gene.ipynb` | Norman 2019 (CRISPRa, K562) | PCA (control-cell co-expression); optional GenePT/Geneformer |
 | `gain_training_dspin.ipynb` | D-SPIN MULT-18 (4 immune cell types) | Morgan fingerprints (SMILES) |
 | `gain_training_combosciplex.ipynb` | combosciplex / GSE206741 (A549) | Morgan fingerprints (SMILES) |
+| `gain_training_combiseq.ipynb` | Combi-Seq / GSE174695 (K562) | Morgan fingerprints (SMILES) |
 
 ## Setup
 
@@ -47,7 +48,7 @@ print(torch.cuda.get_arch_list())   # must contain a matching sm_XX / compute_XX
 
 ## Data
 
-All three notebooks load bundled pseudobulk/delta files under `data/` — no download needed by default.
+All four notebooks load bundled pseudobulk/delta files under `data/` — no download needed by default.
 
 ```
 data/
@@ -62,14 +63,25 @@ data/
 │   ├── profiling_pb_meta.csv                sample / celltype / n_cells per row
 │   ├── profiling_genes.txt                  gene symbols
 │   └── splits/drug_mult18_{celltype}_{split}.json   (12 files: 4 celltypes x 3 splits)
-└── combosciplex/
-    ├── prep/single_deltas.npz                per-drug delta (18 drugs)
-    ├── prep/combo_pb_deltas.npz              per-combo delta (25 combos)
-    ├── prep/gene_symbols.txt
-    ├── prep/drug_smiles.json                 SMILES for all 18 drugs
+├── combosciplex/
+│   ├── prep/single_deltas.npz                per-drug delta (18 drugs)
+│   ├── prep/combo_pb_deltas.npz              per-combo delta (25 combos)
+│   ├── prep/gene_symbols.txt
+│   ├── prep/drug_smiles.json                 SMILES for all 18 drugs
+│   ├── prep/combo_meta.csv                   pid -> drugA/drugB
+│   └── splits/combosciplex_seen{0,1,2}.json
+└── combiseq/
+    ├── prep/single_deltas.npz                per-drug delta (36 drugs)
+    ├── prep/combo_pb_deltas.npz              per-combo delta (377 combos)
+    ├── prep/gene_symbols.txt                 13,446 genes (gene_min_count=50 filter)
+    ├── prep/drug_smiles.json                 SMILES for all 36 drugs
     ├── prep/combo_meta.csv                   pid -> drugA/drugB
-    └── splits/combosciplex_seen{0,1,2}.json
+    └── splits/combiseq_seen{0,1,2}.json
 ```
+
+Note: Combi-Seq is a native condition-level screen (droplet-pooled before sequencing) — its
+bundled deltas are triplicate-averaged pseudobulk directly, with no single-cell aggregation
+step anywhere upstream (unlike the other three datasets, which start from single-cell counts).
 
 Raw single-cell sources (only needed if regenerating the bundled files, or for `USE_PRETRAIN=True`
 in the gene notebook):
@@ -77,6 +89,7 @@ in the gene notebook):
 - Norman 2019 + Replogle K562: scPerturb, Zenodo record [13350497](https://zenodo.org/records/13350497) (`NormanWeissman2019_filtered.h5ad`, `ReplogleWeissman2022_K562_essential.h5ad`) — auto-downloaded by the gene notebook when `USE_PRETRAIN=True`.
 - D-SPIN MULT-18: CaltechDATA, [data.caltech.edu/records/2cjss-wgh69](https://data.caltech.edu/records/2cjss-wgh69) (`drug_profiling_raw_counts.h5ad`, 5.6GB).
 - combosciplex: GEO [GSE206741](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206741) (`count_matrix.mtx.gz` + metadata) for the 6 native drugs; scPerturb Zenodo record 13350497 (`SrivatsanTrapnell2020_sciplex3.h5ad`) for the 12 borrowed drugs.
+- Combi-Seq: GEO [GSE174695](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174695) (`GSE174695_large_scale_matrix.csv.gz` + metadata) — already condition-level (no single-cell counts to download).
 
 ## Running
 
