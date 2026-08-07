@@ -2,10 +2,24 @@
 
 ![GAIN overview](figure.png)
 
-Predicts combinatorial-perturbation response from single-perturbation measurements:
+**a**, Modeling resolution vs. the scientific estimand. Single-cell-resolution methods (GEARS,
+CellFlow, ChemCPA, Scouter, Geneformer) predict individual-cell states or distributions and then
+average over cells to reach the population-level mean response. GAIN and the other
+population-level baselines (Additive, Ridge regression) instead model that population-level
+target directly — matching modeling resolution to the quantity actually being evaluated
+(Pearson correlation, MSE, top-response-gene overlap, direction of change). **b**, GAIN's
+architecture. Perturbations A and B are mapped through a shared two-layer encoder to latent
+representations $H[A]$, $H[B]$. A single-effect head predicts each perturbation's individual
+response — or uses the measured response directly when that perturbation was seen in training —
+and a symmetric interaction head predicts the residual correction $r(A,B)$ from
+$H[A]+H[B]$ and $H[A]\odot H[B]$:
 
-- Single: $\hat{\Delta}(\{A\}) = \delta(A)$
-- Combo: $\hat{\Delta}(\{A,B\}) = \delta(A) + \delta(B) + r(A,B)$
+$$\hat{\Delta}(A,B) = \delta(A) + \delta(B) + r(A,B)$$
+
+**c**, Total training time across all evaluation folds on the Norman, D-SPIN, and ComboSciPlex
+benchmarks (identical hardware per benchmark). GAIN trains substantially faster than every
+deep-learning alternative evaluated — 3.5–33$\times$ less time depending on the benchmark
+(numbers above bars = total minutes).
 
 ## Try it online
 
