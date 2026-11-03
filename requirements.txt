@@ -9,10 +9,7 @@ matplotlib>=3.7
 anndata>=0.10
 h5py>=3.8
 
-# Progress bars (used inside gain/model.py training loop)
-tqdm>=4.65
-
-# Cheminformatics (Morgan fingerprints for drug node features — D-SPIN/combosciplex notebooks only)
+# Cheminformatics (Morgan fingerprints for drug features — D-SPIN and ComboSciPlex notebooks)
 rdkit>=2023.9
 
 # Notebook execution

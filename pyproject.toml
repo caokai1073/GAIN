@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gain-perturb"
+version = "1.0.0"
+description = "GAIN: population-level prediction of combinatorial perturbation responses"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "torch",
+    "anndata",
+]
+
+[project.optional-dependencies]
+drugs = ["rdkit"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["gain"]
