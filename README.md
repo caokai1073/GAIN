@@ -10,7 +10,7 @@ GAIN predicts the response to a combination as the sum of the two single-perturb
 
 $$\hat{\Delta}(A,B) = \hat{\delta}(A) + \hat{\delta}(B) + r(A,B)$$
 
-Single-perturbation responses that were measured are used directly; the others are predicted from perturbation features (gene embeddings or drug fingerprints). The interaction network starts at zero, so an untrained GAIN equals the additive model. Training uses pseudobulk responses projected onto a low-dimensional subspace from all training responses, with an MSE loss.
+Single-perturbation responses that were measured are used directly; the others are predicted from perturbation features (gene embeddings or drug fingerprints). The interaction network starts at zero, so an untrained GAIN equals the additive model. Training uses pseudobulk responses projected onto a low-dimensional subspace from all training responses, with a loss that adds 1 − Pearson correlation and the MSE, each weighted 0.5.
 
 ## Try it online
 
@@ -96,10 +96,10 @@ Each notebook trains GAIN on one fold of the paper's splits from the bundled dat
 | Notebook | Dataset | Features | `n_components` | `epochs` | `weight_decay` |
 |---|---|---|---|---|---|
 | `gain_training_gene.ipynb` | Norman et al. 2019, CRISPRa in K562 | gene PCA loadings | 50 | 200 | 1e-4 |
-| `gain_training_dspin.ipynb` | D-SPIN MULT-18, PBMCs, 4 cell types | Morgan fingerprints | 15 | 500 | 1e-3 |
-| `gain_training_combosciplex.ipynb` | ComboSciPlex (GSE206741), A549 | Morgan fingerprints | 17 | 500 | 1e-3 |
+| `gain_training_dspin.ipynb` | D-SPIN MULT-18, PBMCs, 4 cell types | Morgan fingerprints | 15 | 200 | 1e-4 |
+| `gain_training_combosciplex.ipynb` | ComboSciPlex (GSE206741), A549 | Morgan fingerprints | 17 | 200 | 1e-4 |
 
-All use `hidden=256`, `n_layers=2`, `dropout=0.1`, `lr=1e-3` and `batch_size=1`.
+All use `hidden=256`, `n_layers=2`, `dropout=0.1`, `lr=1e-3`, `batch_size=1` and the default loss (`loss="pearson+mse"`, `alpha=0.5`).
 
 ## Package
 

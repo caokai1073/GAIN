@@ -12,9 +12,14 @@ where z_hat(p) is the measured projected response of p when p is in the training
 s(h_p) otherwise, and r(A, B) is the interaction term. Predictions are mapped back to gene
 space with the response basis.
 
-Training minimizes the mean squared error over the d subspace dimensions, summed over
-training examples. A single perturbation p in the training set contributes
-||s(h_p) - z_p||^2 / d, and a combination contributes ||z_hat(A, B) - z_AB||^2 / d.
+Each training example is scored in the d-dimensional subspace by comparing its predicted
+projected response (s(h_p) for a single p, z_hat(A, B) for a combination) with the
+measured one. The default loss, used in the paper for all datasets, is
+
+    loss = alpha * (1 - pearson(pred, target)) + (1 - alpha) * mean((pred - target)^2),
+
+with alpha = 0.5 and the Pearson correlation taken over the d subspace dimensions.
+loss="mse" gives the plain mean squared error.
 """
 from __future__ import annotations
 
@@ -36,6 +41,14 @@ def split_id(pid: str, sep: str = "+") -> tuple[str, ...]:
     return parts
 
 
+def _pearson_loss(pred: torch.Tensor, target: torch.Tensor) -> torch.Tensor:
+    """1 - Pearson correlation between two vectors."""
+    pred_c = pred - pred.mean()
+    target_c = target - target.mean()
+    denom = (pred_c.norm() * target_c.norm()).clamp(min=1e-8)
+    return 1.0 - (pred_c * target_c).sum() / denom
+
+
 class GAIN:
     """Generalizable Additive Interaction Network.
 
@@ -44,6 +57,8 @@ class GAIN:
     n_components : dimension d of the response subspace (capped at n_train - 1).
     hidden, n_layers, dropout : width and depth of the encoder and dropout in the encoder.
     epochs, lr, weight_decay : Adam training settings.
+    loss : "pearson+mse" (the paper's setting) or "mse".
+    alpha : weight on the Pearson term when loss="pearson+mse".
     batch_size : training examples per gradient step. The paper uses 1.
     sep : separator between the two perturbations of a combination.
     device : "cuda", "cpu" or None (cuda if available).
@@ -52,8 +67,11 @@ class GAIN:
 
     def __init__(self, n_components: int = 50, hidden: int = 256, n_layers: int = 2,
                  dropout: float = 0.1, epochs: int = 200, lr: float = 1e-3,
-                 weight_decay: float = 1e-4, batch_size: int = 1, sep: str = "+",
+                 weight_decay: float = 1e-4, loss: str = "pearson+mse", alpha: float = 0.5,
+                 batch_size: int = 1, sep: str = "+",
                  device: str | None = None, seed: int = 0, verbose: bool = True):
+        if loss not in ("pearson+mse", "mse"):
+            raise ValueError(f"loss must be 'pearson+mse' or 'mse', got {loss!r}")
         self.n_components = n_components
         self.hidden = hidden
         self.n_layers = n_layers
@@ -61,6 +79,8 @@ class GAIN:
         self.epochs = epochs
         self.lr = lr
         self.weight_decay = weight_decay
+        self.loss = loss
+        self.alpha = alpha
         self.batch_size = batch_size
         self.sep = sep
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
@@ -145,7 +165,10 @@ class GAIN:
         else:
             pred = (self._single_term(idx[0], H[0]) + self._single_term(idx[1], H[1])
                     + self.net_.interaction(H[0], H[1]))
-        return torch.mean((pred - target) ** 2)
+        mse = torch.mean((pred - target) ** 2)
+        if self.loss == "mse":
+            return mse
+        return self.alpha * _pearson_loss(pred, target) + (1 - self.alpha) * mse
 
     def _set_measured(self) -> None:
         self.measured_idx_ = {self.name2idx_[p] for p in self.measured_}
